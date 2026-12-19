@@ -2,4 +2,6 @@
 
 Mi primer repositorio. ¡Yujuuu!
 
-Mi primer contribución local pra Github
+Mi primera contribución local para Github
+
+Un commit más desde Github
